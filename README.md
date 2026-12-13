@@ -15,5 +15,15 @@ This repository contains 42 scenario-specific CSV constraint sets derived from a
 4. Verify prescription dose, relative-dose interpretation, structure definitions and exclusions, laterality, and target coverage.
 5. Compare representative MIM DVH values with the treatment planning system and obtain qualified clinical review before clinical use.
 
+<!-- canonical-academic-profile-start -->
+---
 
+### Author & Canonical Academic Reference
 
+Developed by **Thanh-Tai Duong, Ph.D.** for clinical radiotherapy physics dose-constraint standardization (educational/research reference).
+
+- **Author:** Thanh-Tai Duong, Ph.D. (Thanh Tai Duong · TS. Dương Thanh Tài)
+- **Official Website:** [https://thanhtaiduong.com/](https://thanhtaiduong.com/)
+- **Publications (69 Records):** [https://thanhtaiduong.com/publications/](https://thanhtaiduong.com/publications/)
+- **ORCID:** [0000-0001-7276-8105](https://orcid.org/0000-0001-7276-8105) · **Google Scholar:** [Profile](https://scholar.google.com/citations?hl=en&user=D_fwrx4AAAAJ) · **Web of Science:** [U-9445-2018](https://www.webofscience.com/wos/author/record/U-9445-2018)
+<!-- canonical-academic-profile-end -->
