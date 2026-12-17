@@ -1,0 +1,34 @@
+{
+  "title": "ASTRO 2026 DVH Dose Constraints for MIM 7.4.5 (42 Scenario-Specific Templates & Schema Validator)",
+  "description": "42 scenario-specific MIM Maestro 7.4.5 CSV dose-constraint templates (634 constraints across all 25 tables T01-T25 of ASTRO 2026 Appendix E3, Puckett et al., Practical Radiation Oncology 2026;16:294-317) accompanied by a zero-dependency Python schema validator, automated CI test suite, and contour-mapping catalog.",
+  "upload_type": "dataset",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Duong, Thanh-Tai",
+      "affiliation": "Department of Medical Physics, Faculty of Medicine, Nguyen Tat Thanh University, Ho Chi Minh City, Viet Nam",
+      "orcid": "0000-0001-7276-8105"
+    }
+  ],
+  "keywords": [
+    "ASTRO 2026",
+    "dose constraints",
+    "DVH compendium",
+    "MIM Maestro",
+    "radiation oncology",
+    "medical physics",
+    "treatment planning QA"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.prro.2025.11.003",
+      "relation": "isDerivedFrom",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://thanhtaiduong.com/research/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
