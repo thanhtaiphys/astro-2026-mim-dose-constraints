@@ -74,7 +74,9 @@ def test_open_science_metadata_and_source_pdf_present() -> None:
 
     lic = (ROOT / "LICENSE").read_text(encoding="utf-8")
     assert "MIT License" in lic
-    assert "10.1016/j.prro.2025.11.003" in lic
+    notice = (ROOT / "NOTICE.md").read_text(encoding="utf-8")
+    assert "10.1016/j.prro.2025.11.003" in notice
+    assert "CC BY 4.0" in notice
 
     cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
     assert "cff-version: 1.2.0" in cff
