@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+title: "ASTRO 2026 DVH Dose Constraints for MIM 7.4.5"
+message: "If you use these MIM 7.4.5 dose-constraint templates or validation utilities in clinical QA, standardization, or research, please cite both this repository and the primary ASTRO 2026 consensus paper."
+type: dataset
+version: "1.1.0"
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/thanhtaiphys/astro-2026-mim-dose-constraints"
+url: "https://thanhtaiduong.com/research/"
+authors:
+  - family-names: Duong
+    given-names: Thanh-Tai
+    orcid: "https://orcid.org/0000-0001-7276-8105"
+    affiliation: "Department of Medical Physics, Faculty of Medicine, Nguyen Tat Thanh University, Ho Chi Minh City, Viet Nam"
+keywords:
+  - ASTRO 2026
+  - dose constraints
+  - DVH compendium
+  - MIM Maestro
+  - radiation oncology
+  - medical physics
+  - treatment planning QA
+references:
+  - type: article
+    title: "Dose-Volume Histogram Compendium of Dose Constraints for Treatment Planning: An ASTRO Consensus Paper"
+    authors:
+      - family-names: Puckett
+        given-names: Lindsay L.
+    journal: "Practical Radiation Oncology"
+    year: 2026
+    volume: 16
+    start: 294
+    end: 317
+    doi: "10.1016/j.prro.2025.11.003"
+abstract: >-
+  Forty-two scenario-specific MIM 7.4.5 CSV dose-constraint templates derived
+  from all 25 tables in the ASTRO 2026 Dose-Volume Histogram Compendium
+  (Appendix E3), accompanied by automated schema integrity validation and
+  contour placeholder documentation.
